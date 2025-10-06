@@ -1,3 +1,5 @@
 #!/bin/bash
 
-ln -sf .tmux.conf ~/.tmux.conf
+BASE_DIR=$(pwd)
+
+ln -sf ${BASE_DIR}/.tmux.conf ~/.tmux.conf
